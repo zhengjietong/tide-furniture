@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<rect width="640" height="420" fill="#f6f1e7"/>
+<path d="M60.0,100.3 L73.0,99.2 L86.0,98.1 L99.0,97.1 L112.0,96.2 L125.0,95.3 L138.0,94.6 L151.0,94.0 L164.0,93.6 L177.0,93.4 L190.0,93.3 L203.0,93.4 L216.0,93.6 L229.0,94.0 L242.0,94.6 L255.0,95.3 L268.0,96.2 L281.0,97.1 L294.0,98.1 L307.0,99.2 L320.0,100.3 L333.0,101.4 L346.0,102.5 L359.0,103.5 L372.0,104.5 L385.0,105.3 L398.0,106.0 L411.0,106.6 L424.0,107.0 L437.0,107.3 L450.0,107.4 L463.0,107.3 L476.0,107.0 L489.0,106.6 L502.0,106.0 L515.0,105.3 L528.0,104.5 L541.0,103.5 L554.0,102.5 L567.0,101.4 L580.0,100.3 L580.0,350.0 L60.0,350.0 Z" fill="#e3c298" stroke="#8a6b45" stroke-width="3"/>
+<circle cx="102" cy="332" r="6" fill="#0b5d6b"/><circle cx="538" cy="332" r="6" fill="#0b5d6b"/>
+<line x1="60.0" y1="375" x2="580.0" y2="375" stroke="#17323b"/>
+<text x="320.0" y="398" text-anchor="middle" font-family="Georgia" font-size="19">Low table · 713 × 520 × 352 mm · tide 0.274</text>
+<text x="320.0" y="34" text-anchor="middle" font-family="Georgia" font-size="15" fill="#0b5d6b">dovetail slide · wave 19.3 mm · load check 35.1 kg</text>
+</svg>

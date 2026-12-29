@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<rect width="640" height="420" fill="#f6f1e7"/>
+<path d="M187.8,70.4 L194.4,68.8 L201.0,67.2 L207.6,65.7 L214.2,64.3 L220.8,63.1 L227.4,62.0 L234.1,61.1 L240.7,60.5 L247.3,60.1 L253.9,60.0 L260.5,60.1 L267.1,60.5 L273.7,61.1 L280.3,62.0 L286.9,63.1 L293.6,64.3 L300.2,65.7 L306.8,67.2 L313.4,68.8 L320.0,70.4 L326.6,72.1 L333.2,73.7 L339.8,75.2 L346.4,76.6 L353.1,77.8 L359.7,78.9 L366.3,79.7 L372.9,80.4 L379.5,80.8 L386.1,80.9 L392.7,80.8 L399.3,80.4 L405.9,79.7 L412.6,78.9 L419.2,77.8 L425.8,76.6 L432.4,75.2 L439.0,73.7 L445.6,72.1 L452.2,70.4 L452.2,350.0 L187.8,350.0 Z" fill="#e3c298" stroke="#8a6b45" stroke-width="3"/>
+<line x1="187.77533039647577" y1="170" x2="452" y2="170" stroke="#8a6b45" stroke-width="3"/><line x1="187.77533039647577" y1="257" x2="452" y2="257" stroke="#8a6b45" stroke-width="3"/><circle cx="209" cy="332" r="6" fill="#0b5d6b"/><circle cx="431" cy="332" r="6" fill="#0b5d6b"/>
+<line x1="187.77533039647577" y1="375" x2="452.22466960352426" y2="375" stroke="#17323b"/>
+<text x="320.0" y="398" text-anchor="middle" font-family="Georgia" font-size="19">Bedside crate · 414 × 334 × 454 mm · tide 0.84</text>
+<text x="320.0" y="34" text-anchor="middle" font-family="Georgia" font-size="15" fill="#0b5d6b">mortise tenon · wave 32.7 mm · load check 20.9 kg</text>
+</svg>

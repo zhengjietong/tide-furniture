@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<rect width="640" height="420" fill="#f6f1e7"/>
+<path d="M197.2,64.9 L203.3,64.2 L209.5,63.4 L215.6,62.7 L221.7,62.0 L227.9,61.4 L234.0,60.9 L240.2,60.5 L246.3,60.2 L252.4,60.1 L258.6,60.0 L264.7,60.1 L270.9,60.2 L277.0,60.5 L283.2,60.9 L289.3,61.4 L295.4,62.0 L301.6,62.7 L307.7,63.4 L313.9,64.2 L320.0,64.9 L326.1,65.7 L332.3,66.5 L338.4,67.2 L344.6,67.8 L350.7,68.4 L356.8,68.9 L363.0,69.3 L369.1,69.6 L375.3,69.8 L381.4,69.9 L387.6,69.8 L393.7,69.6 L399.8,69.3 L406.0,68.9 L412.1,68.4 L418.3,67.8 L424.4,67.2 L430.5,66.5 L436.7,65.7 L442.8,64.9 L442.8,350.0 L197.2,350.0 Z" fill="#e3c298" stroke="#8a6b45" stroke-width="3"/>
+<line x1="197.1764705882353" y1="170" x2="443" y2="170" stroke="#8a6b45" stroke-width="3"/><line x1="197.1764705882353" y1="257" x2="443" y2="257" stroke="#8a6b45" stroke-width="3"/><circle cx="217" cy="332" r="6" fill="#0b5d6b"/><circle cx="423" cy="332" r="6" fill="#0b5d6b"/>
+<line x1="197.1764705882353" y1="375" x2="442.82352941176475" y2="375" stroke="#17323b"/>
+<text x="320.0" y="398" text-anchor="middle" font-family="Georgia" font-size="19">Shelf · 720 × 317 × 850 mm · tide 0.412</text>
+<text x="320.0" y="34" text-anchor="middle" font-family="Georgia" font-size="15" fill="#0b5d6b">dovetail slide · wave 28.9 mm · load check 38.0 kg</text>
+</svg>

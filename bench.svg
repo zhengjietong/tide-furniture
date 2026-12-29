@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<rect width="640" height="420" fill="#f6f1e7"/>
+<path d="M60.0,159.0 L73.0,158.4 L86.0,157.8 L99.0,157.3 L112.0,156.8 L125.0,156.4 L138.0,156.0 L151.0,155.7 L164.0,155.5 L177.0,155.4 L190.0,155.3 L203.0,155.4 L216.0,155.5 L229.0,155.7 L242.0,156.0 L255.0,156.4 L268.0,156.8 L281.0,157.3 L294.0,157.8 L307.0,158.4 L320.0,159.0 L333.0,159.5 L346.0,160.1 L359.0,160.6 L372.0,161.1 L385.0,161.5 L398.0,161.9 L411.0,162.2 L424.0,162.4 L437.0,162.5 L450.0,162.6 L463.0,162.5 L476.0,162.4 L489.0,162.2 L502.0,161.9 L515.0,161.5 L528.0,161.1 L541.0,160.6 L554.0,160.1 L567.0,159.5 L580.0,159.0 L580.0,350.0 L60.0,350.0 Z" fill="#e3c298" stroke="#8a6b45" stroke-width="3"/>
+<circle cx="102" cy="332" r="6" fill="#0b5d6b"/><circle cx="538" cy="332" r="6" fill="#0b5d6b"/>
+<line x1="60.0" y1="375" x2="580.0" y2="375" stroke="#17323b"/>
+<text x="320.0" y="398" text-anchor="middle" font-family="Georgia" font-size="19">Bench · 1023 × 416 × 383 mm · tide 0.197</text>
+<text x="320.0" y="34" text-anchor="middle" font-family="Georgia" font-size="15" fill="#0b5d6b">mortise tenon · wave 14.3 mm · load check 6.6 kg</text>
+</svg>

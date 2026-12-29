@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TIDE FURNITURE</title>
+<style>
+body{margin:0;font-family:Georgia,serif;color:#17323b;background:#f6f1e7}
+header,section{max-width:1100px;margin:auto;padding:48px 24px}
+h1{font-size:clamp(44px,8vw,96px);letter-spacing:.08em;margin:0}
+.sub{font-size:20px;max-width:720px;line-height:1.6}
+img{width:100%;border-radius:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #d8cdb8;border-radius:14px;padding:18px}
+.teal{color:#0b5d6b} input[type=range]{width:100%}
+#wave{height:120px} .rej{font-size:13px;opacity:.75}
+</style>
+<header><p class="teal">AI-GENERATED DESIGN SYSTEM · STRUCTURALLY EXAMINED</p>
+<h1>TIDE<br>FURNITURE</h1>
+<p class="sub">Furniture for small coastal homes, generated under two constraints:
+its shape language follows a daily tide curve, while every variant must pass
+the same joinery, board-size and load rules. Imagination, required to pass a
+structural exam.</p>
+<img src="family.webp" alt="Six-piece Tide Furniture family"></header>
+
+<section><h2>Drag the tide</h2>
+<input id="tide" type="range" min="0" max="100" value="50">
+<svg id="wave" viewBox="0 0 1000 120" preserveAspectRatio="none" width="100%">
+<path id="path" fill="none" stroke="#0b5d6b" stroke-width="5"/></svg>
+<p id="readout"></p>
+<div class="grid" id="family"></div></section>
+
+<section><h2>In the room</h2><img src="room.webp" alt="Tide Furniture in a coastal apartment">
+<p class="sub">As the tide rises, the room opens: bench, table, shelf and divider
+rearrange along the same curve that shaped them.</p></section>
+
+<section><h2>The rejection wall</h2>
+<p class="sub">240 variants were generated. 159 were rejected by the rule checker. In the documented sample: 40 oversize boards, 23 wave amplitudes that would cut through the board, 23 loads beyond the simplified capacity, and the rest spans beyond the joint limit. Rejection is part of the design evidence, not hidden.</p>
+<div class="grid" id="wall"></div></section>
+
+<section><h2>AI techniques</h2><p class="sub">Text-to-image generation for form
+candidates (prompts logged); programmatic constraint checking in Python
+(joinery / board / load rules); parametric dimensions per piece; interactive
+tide slider. Tide curve is a labelled simulation. No third-party imagery,
+likeness or brand assets.</p></section>
+
+<script>
+const FAMILY=[
+["Bench",1023,416,383,.197,"mortise-tenon"],["Low table",713,520,352,.274,"dovetail slide"],
+["Shelf",720,317,850,.412,"dovetail slide"],["Stool",420,379,418,.561,"dovetail slide"],
+["Room divider",829,290,1003,.502,"mortise-tenon"],["Bedside crate",414,334,454,.84,"mortise-tenon"]];
+const REJ=[["bench-03","span 1210mm > mortise-tenon limit 1100mm"],
+["low_table-11","exceeds board size"],["shelf-07","load exceeds simplified span capacity"],
+["stool-19","wave amplitude would cut through board thickness"],
+["room_divider-02","height outside usable range"],["bedside_crate-14","exceeds board size"]];
+const fam=document.getElementById('family'),wall=document.getElementById('wall');
+function draw(t){
+ let d='M0 '+(90-60*t);
+ for(let x=0;x<=1000;x+=20)d+=' L'+x+' '+(60-(10+45*t)*Math.sin(x/1000*Math.PI*2));
+ document.getElementById('path').setAttribute('d',d);
+ document.getElementById('readout').textContent=
+  'Tide height '+(t*100).toFixed(0)+'% — wave amplitude '+(8+42*t).toFixed(0)+' mm, pieces at or below this tide are in use.';
+ const FILES=['bench','low_table','shelf','stool','room_divider','bedside_crate'];
+ fam.innerHTML=FAMILY.map((p,i)=>`<div class="card" style="opacity:${p[4]<=t+.25?1:.35}">
+  <img src="./${FILES[i]}.svg" alt="${p[0]} parametric drawing">
+  <h3>${p[0]}</h3><p>${p[1]} × ${p[2]} × ${p[3]} mm<br>Tide ${p[4]} · ${p[5]}</p></div>`).join('');
+}
+document.getElementById('tide').oninput=e=>draw(e.target.value/100);draw(.5);
+wall.innerHTML=REJ.map(r=>`<div class="card rej"><b>${r[0]}</b><br>Rejected: ${r[1]}</div>`).join('');
+</script></html>

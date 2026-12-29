@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<rect width="640" height="420" fill="#f6f1e7"/>
+<path d="M174.3,69.7 L181.6,68.2 L188.9,66.7 L196.2,65.3 L203.4,64.0 L210.7,62.8 L218.0,61.8 L225.3,61.1 L232.6,60.5 L239.9,60.1 L247.2,60.0 L254.4,60.1 L261.7,60.5 L269.0,61.1 L276.3,61.8 L283.6,62.8 L290.9,64.0 L298.1,65.3 L305.4,66.7 L312.7,68.2 L320.0,69.7 L327.3,71.2 L334.6,72.7 L341.9,74.1 L349.1,75.4 L356.4,76.5 L363.7,77.5 L371.0,78.3 L378.3,78.9 L385.6,79.2 L392.8,79.4 L400.1,79.2 L407.4,78.9 L414.7,78.3 L422.0,77.5 L429.3,76.5 L436.6,75.4 L443.8,74.1 L451.1,72.7 L458.4,71.2 L465.7,69.7 L465.7,350.0 L174.3,350.0 Z" fill="#e3c298" stroke="#8a6b45" stroke-width="3"/>
+<circle cx="198" cy="332" r="6" fill="#0b5d6b"/><circle cx="442" cy="332" r="6" fill="#0b5d6b"/>
+<line x1="174.3062200956938" y1="375" x2="465.6937799043062" y2="375" stroke="#17323b"/>
+<text x="320.0" y="398" text-anchor="middle" font-family="Georgia" font-size="19">Stool · 420 × 379 × 418 mm · tide 0.561</text>
+<text x="320.0" y="34" text-anchor="middle" font-family="Georgia" font-size="15" fill="#0b5d6b">dovetail slide · wave 27.9 mm · load check 55.4 kg</text>
+</svg>
